@@ -9,5 +9,6 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://www.productionhacks.com/">Production Hacks</a></li>
 <li><a href="http://ariejan.net/">Ariejan.net</a></li>
 <li><a href="http://blog.jetthoughts.com/">JetThoughts' articles</a></li>
+<li><a href="http://blog.danielfscher.com/">Daniel Fischer</a></li>
 <li><a href="http://yoursite/">enter  your site here...</a></li>
 </ul> 
