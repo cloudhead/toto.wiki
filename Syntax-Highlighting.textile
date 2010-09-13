@@ -1,12 +1,12 @@
 Toto has no built-in method of highlighting code, but there are other ways to go about it. Here are some of the possible methods.
 
-h3. Using Rack::CodeHighlight
+h3. Using Rack::CodeHighlighter
 
-It's the easy way to go for toto is a Rack app. Rack::CodeHighlight supports several highlighting library, just pick which ever you like.
+It's the easy way to go for toto is a Rack app. Install the "Rack::CodeHighlighter":http://github.com/wbzyl/rack-codehighlighter gem, which will provides you with support for several highlighting libraries — just pick which ever you like among those available.
 
 h4. Using CodeRay
 
-To use "CodeRay":http://coderay.rubychan.de with Rack::CodeHighlight, you'd add the following lines to your @config.ru@ file:
+To use "CodeRay":http://coderay.rubychan.de with Rack::CodeHighlight, install the gem and add the following lines to your @config.ru@ file:
 
 bc. require 'coderay'
 require 'rack/codehighlighter'
@@ -37,17 +37,17 @@ Some more?
 
     :::php
     echo "Hello World";
-
+    
     MyClass::staticMethod();
-
+    
     class A {
         private $a;
-
+        
         public function f() {
             $this->a = "123";
         }
     }
-
+    
     $a = new A();
     $a->f();
 
