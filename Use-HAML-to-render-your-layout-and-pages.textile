@@ -11,4 +11,11 @@ Using HAML with Toto is quite easy.
 
 Note: the <code>:ugly</code> parameter prevents Haml from indenting <code>pre</code> blocks. It also gives better performance. 
 
+3. Set error codes to be rendered with HAML as well:
+
+<pre><code>  set :error do |code|
+    ::Haml::Engine.new(File.read("templates/pages/#{code}.haml"), :format => :html5, :ugly => true).render(@context)
+  end
+</code></pre>
+
 You may be interested in "this erb2haml converter":http://github.com/chikamichi/stuff/blob/master/ruby/convertERB2HAML.rb.
