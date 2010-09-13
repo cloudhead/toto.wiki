@@ -7,7 +7,7 @@ h4. Using CodeRay
 To use "CodeRay":coderay with "Rack::CodeHighlight":codehighlight you add the following lines to your @config.ru@ file:
 
 bc. require 'coderay'
-reqiure 'rack/codehighlighter'
+require 'rack/codehighlighter'
 use Rack::Codehighlighter, :coderay, :markdown => true, :element => "pre>code", :pattern => /\A:::(\w+)\s*(\n|&#x000A;)/i, :logging => true
 
 You will also need to the CSS, you can get it by running the command @coderay_stylesheet@. Save the output of the command to a file, like "coderay.css" in public/css/?
