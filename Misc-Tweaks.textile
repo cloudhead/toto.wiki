@@ -3,3 +3,11 @@ A collection of things that are short enough that don't need their own page. (if
 h1. Using markdown in your templates
 
 In your templates, Toto exposes the @markdown@ method, so you can parse markdown in any text or metadata. A common use case is parsing markdown in the title of your post, which Toto doesn't do by default. To do so, add @<%= markdown article.title %>@ to your template.
+
+h1. Adding extra metadata (such as tags or categories) to your post
+
+Every piece of extra information in an article's YAML head matter is available in a hashish way via the @context variable. For instance, to list all the tags a post may have (presuming they are space seperated) you can use
+
+bc. <% @context[:tags].split.each do |tag| %>
+  <a href="/tags/<%= tag %>"><%= tag %></a>
+<% end %>
