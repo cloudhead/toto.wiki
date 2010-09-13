@@ -1,3 +1,5 @@
+For a longer discussion see <a href="http://respond-to-blog.heroku.com/2010/02/12/integrating-toto-and-rails/">Integrating toto and Rails</a>
+
 Toto works great if your existing rails application needs a blog.  Here's how to do it.
 
 1.) cd your_rails_app
