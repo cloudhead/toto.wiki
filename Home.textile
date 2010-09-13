@@ -1,7 +1,10 @@
-Welcome to the toto wiki!
 
-<h3>Blog posts about Toto</h3>
-<a href="http://www.rubyinside.com/deploy-blog-with-toto-and-heroku-2962.html/comment-page-1#comment-40726">
-Deploy A Free, Ruby Powered Blog In 5 Minutes with Toto and Heroku</a> by <a href="http://twitter.com/peterc">Peter Cooper</a>
-<a href="http://respond-to-blog.heroku.com/2010/02/11/powered-by-toto-a-simple-and-elegant-blog-platform/">Powered by toto: A simple and elegant blog platform</a> by <a href="http://github.com/malyk">malyk</a>
-<a href="http://respond-to-blog.heroku.com/2010/02/12/integrating-toto-and-rails/">Integrating toto and Rails</a> by <a href="http://github.com/malyk">malyk</a>
+h2. Wordpress to toto converters
+
+* "A python converter":http://gist.github.com/338292 by Joseph Weissman
+
+h2. Blog posts about Toto
+
+"Deploy A Free, Ruby Powered Blog In 5 Minutes with Toto and Heroku":http://www.rubyinside.com/deploy-blog-with-toto-and-heroku-2962.html by "Peter Cooper":http://twitter.com/peterc
+"Powered by toto: A simple and elegant blog platform":http://respond-to-blog.heroku.com/2010/02/11/powered-by-toto-a-simple-and-elegant-blog-platform/ by "malyk":http://github.com/malyk
+"Integrating toto and Rails":http://respond-to-blog.heroku.com/2010/02/12/integrating-toto-and-rails/ by "malyk":http://github.com/malyk
