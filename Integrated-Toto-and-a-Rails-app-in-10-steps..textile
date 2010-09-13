@@ -15,7 +15,7 @@ Toto works great if your existing rails application needs a blog.  Here's how to
 7.) cd .. (back to the root of your rails app)
 8.) create a Rack config file, config.ru, in your rails root.
 9.) Open config.ru in your favorite text editor and add the following
-<pre>
+<pre><code>
 require 'toto'
 require 'config/environment.rb'
 
@@ -25,7 +25,7 @@ use Rack::Static, :urls => ['/stylesheets', '/javascripts', '/images', '/favicon
 use Rack::ShowExceptions
 use Rack::CommonLogger
 
-# Run application
+#run the toto application
 toto = Toto::Server.new do
   #override the default location for the toto directories
   Toto::Paths = {
@@ -64,6 +64,6 @@ end.to_app
 
 run app
 
-</pre>
+</code></pre>
 
 10.) run your app to test it with "rackup" and then deploy it to heroku with git push heroku master.
