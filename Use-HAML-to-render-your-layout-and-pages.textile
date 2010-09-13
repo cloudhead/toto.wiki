@@ -8,3 +8,5 @@ Using HAML with Toto is quite easy.
     ::Haml::Engine.new(File.read("#{path}/#{page}.haml"), :format => :html5).render(ctx)
   }
 </code></pre>
+
+You may be interested in "this erb2haml converter":http://github.com/chikamichi/stuff/blob/master/ruby/convertERB2HAML.rb.
