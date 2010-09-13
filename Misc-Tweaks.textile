@@ -6,8 +6,19 @@ In your templates, Toto exposes the @markdown@ method, so you can parse markdown
 
 h1. Adding extra metadata (such as tags or categories) to your post
 
-Every piece of extra information in an article's YAML head matter is available in a hashish way via the @context variable. For instance, to list all the tags a post may have (presuming they are space seperated) you can use
+Metadata is no different than the other attributes of your articles, such as the @date@, @title@, or @author@. So adding your own metadata is simply a matter of adding some extra attributes to the article YAML headers. 
+In the article templates, you can usually access the extra YAML information just like any other property of your article. For instance, to list all the tags a post may have (presuming they are space seperated) you can use:
 
-bc. <% @context[:tags].split.each do |tag| %>
+bc. <% article[:tags].split.each do |tag| %>
   <a href="/tags/<%= tag %>"><%= tag %></a>
 <% end %>
+
+This presumes you added something like
+
+bc. tags: foo bar baz
+
+to your article.
+
+h2. Accessing article data from the layout
+
+Article metadata is available via the @@context@ variable, when not in the article templates. This is useful for adding @<meta>@ tags in your @<head>@, with article information.
