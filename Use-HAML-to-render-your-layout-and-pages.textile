@@ -1,0 +1,10 @@
+Using HAML with Toto is quite easy.
+
+1. Require 'haml' in your config.ru
+
+2. Add the following snippet to your Toto::Server block:
+
+<pre><code>  set :to_html,     lambda {|path, page, ctx|
+    ::Haml::Engine.new(File.read("#{path}/#{page}.haml"), :format => :html5).render(ctx)
+  }
+</code></pre>
