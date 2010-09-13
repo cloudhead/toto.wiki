@@ -5,8 +5,10 @@ Using HAML with Toto is quite easy.
 2. Add the following snippet to your Toto::Server block:
 
 <pre><code>  set :to_html,     lambda {|path, page, ctx|
-    ::Haml::Engine.new(File.read("#{path}/#{page}.haml"), :format => :html5).render(ctx)
+    ::Haml::Engine.new(File.read("#{path}/#{page}.haml"), :format => :html5, :ugly => true).render(ctx)
   }
 </code></pre>
+
+Note: the <code>:ugly</code> parameter prevents Haml from indenting <code>pre</code> blocks. It also gives better performance. 
 
 You may be interested in "this erb2haml converter":http://github.com/chikamichi/stuff/blob/master/ruby/convertERB2HAML.rb.
