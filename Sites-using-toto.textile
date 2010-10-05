@@ -14,5 +14,6 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://josephmclaughlin.me/">josephmclaughlin.me</a></li>
 <li><a href="http://beyondthetype.com/">Beyond The Type</a></li>
 <li><a href="http://andr3w.net">andr3w.net</a></li>
+<li><a href="http://www.resistorsoftware.com">Resistor Software</a></li>
 <li><a href="http://yoursite/">enter  your site here...</a></li>
 </ul> 
