@@ -17,6 +17,7 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://www.resistorsoftware.com">Resistor Software</a></li>
 <li><a href="http://xtargets.com">XTargets</a></li>
 <li><a href="http://amdavidson.com">amdavidson.com</a></li>
-<li><a href="http://yoursite/">enter  your site here...</a></li>
+<li><a href="http://grapepudding.com">grape pudding</a></li>
+<li><a href="http://example.com/">enter  your site here...</a></li>
 
 </ul> 
