@@ -26,6 +26,7 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://andrewvos.com/">andrewvos.com</a></li>
 <li><a href="http://bungabunga.trombamilano.it">Bunga Bunga Blog</a></li>
 <li><a href="http://photo.emagery.net/">Photoemagery - Mike Kelly</a></li>
+<li><a href="http://patshaughnessy.net/">patshaughnessy.net</a></li>
 <li><a href="http://example.com/">enter  your site here...</a></li>
 
 </ul> 
