@@ -8,8 +8,7 @@ h2. Blog posts about Toto
 "Powered by toto: A simple and elegant blog platform":http://respond-to-blog.heroku.com/2010/02/11/powered-by-toto-a-simple-and-elegant-blog-platform/ by "malyk":http://github.com/malyk
 "Integrating toto and Rails":http://respond-to-blog.heroku.com/2010/02/12/integrating-toto-and-rails/ by "malyk":http://github.com/malyk
 "4 tips for how to customize a Toto blog site":http://patshaughnessy.net/2011/1/23/4-tips-for-how-to-customize-a-toto-blog-site and "Customizing Toto to support blog post categories":http://patshaughnessy.net/2011/2/3/customizing-toto-to-support-blog-post-categories by "Pat Shaughnessy":http://twitter.com/pat_shaughnessy
-"Cheap Toto Pagination":http://vincentwoo.com/2011/02/23/cheap-toto-pagination/
-
+"Cheap Toto Pagination":http://vincentwoo.com/2011/02/23/cheap-toto-pagination/ by "Vincent Woo":http://github.com/vincentwoo
 h2. General Information
 
 * "Blogs using toto":http://wiki.github.com/cloudhead/toto/sites-using-toto
