@@ -34,5 +34,6 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://jkfill.com">jkfill blog</a></li>
 <li><a href="http://deallocatedobjects.com">Deallocated Objects</a></li>
 <li><a href="http://micahsnewyork.com">Micah's New York</a></li>
+<li><a href="http://scefly.heroku.com">scefly's blog</a></li>
 <li><a href="http://example.com/">enter  your site here...</a></li>
 </ul> 
