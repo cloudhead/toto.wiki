@@ -39,5 +39,6 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://antihoe.org/">antihoe.org - ajclark</a></li>
 <li><a href="http://mightymechanic.com/">Mighty Mechanic</a></li>
 <li><a href="http://vincentwoo.com/">Vincent Woo</a></li>
+<li><a href="http://bugfixer.endel.me/">Bug-fixer blog</a></li>
 <li><a href="http://example.com/">enter  your site here...</a></li>
 </ul> 
