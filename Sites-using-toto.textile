@@ -2,6 +2,7 @@ These are some sites that are powered by toto. <br>
 Please add your site here to complete the list - and to show off your work ;-).
 
 <ul>
+<li><a href="http://anderegg.ca"> anderegg.ca </a></li>
 <li><a href="http://www.ninjaconfessions.com">Ninja Confessions Ruby Blog</a></li>
 <li><a href="http://5v3n.com">5v3n.com</a></li>
 <li><a href="http://www.usabilitypost.com/">UsabilityPost</a></li>
