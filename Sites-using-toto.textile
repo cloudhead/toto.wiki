@@ -37,6 +37,7 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://secondplanet-blog.heroku.com">secondplanet blog</a></li>
 <li><a href="http://www.themodestrubyist.com/">the modest rubyist</a></li>
 <li><a href="http://openmonkey.com/">Tim Riley</a></li>
+<li><a href="http://tlvince.com/">tlvince.com</a></li>
 <li><a href="http://torybriggs.com/">torybriggs.com the web, curated</a></li>
 <li><a href="http://www.usabilitypost.com/">UsabilityPost</a></li>
 <li><a href="http://vincentwoo.com/">Vincent Woo</a></li>
