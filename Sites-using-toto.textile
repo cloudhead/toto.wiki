@@ -11,7 +11,6 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://ariejan.net/">Ariejan.net</a></li>
 <li><a href="http://artemk.name/">artemk blog</a></li>
 <li><a href="http://arturoherrero.com/">Arturo Herrero</a></li>
-<li><a href="http://awardwinningfjords.com/">Award-winning Fjords</a></li>
 <li><a href="http://beyondthetype.com/">Beyond The Type</a></li>
 <li><a href="http://bugfixer.endel.me/">Bug-fixer blog</a></li>
 <li><a href="http://bungabunga.trombamilano.it">Bunga Bunga Blog</a></li>
