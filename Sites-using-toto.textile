@@ -41,6 +41,7 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://torybriggs.com/">torybriggs.com the web, curated</a></li>
 <li><a href="http://www.usabilitypost.com/">UsabilityPost</a></li>
 <li><a href="http://vincentwoo.com/">Vincent Woo</a></li>
+<li><a href="http://www.weatheredwatcher.com">WeatheredWatcher</a></li>
 <li><a href="http://wowkhmer.com/">WowKhmer - Samnang Chhun</a></li>
 <li><a href="http://xtargets.com">XTargets</a></li>
 </ul> 
