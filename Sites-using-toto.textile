@@ -15,6 +15,7 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://bugfixer.endel.me/">Bug-fixer blog</a></li>
 <li><a href="http://bungabunga.trombamilano.it">Bunga Bunga Blog</a></li>
 <li><a href="http://cawlin.com">cawlin.com</a></li>
+<li><a href="http://blog.dydra.com/">blog.dydra.com</a></li>
 <li><a href="http://vincentwoo.com">close enough</a></li>
 <li><a href="http://beyondthetype.com/">Beyond The Type</a></li>
 <li><a href="http://deallocatedobjects.com">Deallocated Objects</a></li>
