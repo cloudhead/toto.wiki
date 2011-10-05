@@ -29,6 +29,7 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://josephmclaughlin.me/">josephmclaughlin.me</a></li>
 <li><a href="http://micahsnewyork.com">Micah's New York</a></li>
 <li><a href="http://mightymechanic.com/">Mighty Mechanic</a></li>
+<li><a href="http://monospaced-thoughts.com/">Monospaced Thoughts</a></li>
 <li><a href="http://blog.nyhacker.org">nyhacker</a></li>
 <li><a href="http://patshaughnessy.net/">patshaughnessy.net</a></li>
 <li><a href="http://photo.emagery.net/">Photoemagery - Mike Kelly</a></li>
