@@ -19,6 +19,7 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://vincentwoo.com">close enough</a></li>
 <li><a href="http://beyondthetype.com/">Beyond The Type</a></li>
 <li><a href="http://deallocatedobjects.com">Deallocated Objects</a></li>
+<li><a href="http://enplotz.de/blog/">enplotz.de</a></li>
 <li><a href="http://foobar.me">Far Far Away</a></li>
 <li><a href="http://www.gfxpro.com/">GFXpro - Design & Development</a></li>
 <li><a href="http://grapepudding.com">grape pudding</a></li>
