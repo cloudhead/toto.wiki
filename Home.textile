@@ -2,6 +2,7 @@ h2. Wordpress to toto converters
 
 * "A ruby converter":https://github.com/skout23/toto-import-from-wordpress by Scott Stout
 * "A python converter":http://gist.github.com/338292 by Joseph Weissman
+* "A perl converter":http://akam.me/2011/03/14/perl-blog-converting-script/ by "Jack Biggs":http://akam.me/about
 
 h2. Blog posts about Toto
 
