@@ -3,11 +3,8 @@ Please add your site here to complete the list - and to show off your work ;-).
 
 <ul>
 <li><a href="http://5v3n.com">5v3n.com</a></li>
-<li><a href="http://amdavidson.com">amdavidson.com</a></li>
 <li><a href="http://anderegg.ca"> anderegg.ca </a></li>
-<li><a href="http://andr3w.net">andr3w.net</a></li>
 <li><a href="http://andrewvos.com/">andrewvos.com</a></li>
-<li><a href="http://antihoe.org/">antihoe.org - ajclark</a></li>
 <li><a href="http://ariejan.net/">Ariejan.net</a></li>
 <li><a href="http://artemk.name/">artemk blog</a></li>
 <li><a href="http://arturoherrero.com/">Arturo Herrero</a></li>
@@ -30,7 +27,6 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://jkfill.com">jkfill blog</a></li>
 <li><a href="http://blog.jlank.com/">jLank</a></li>
 <li><a href="http://josephmclaughlin.me/">josephmclaughlin.me</a></li>
-<li><a href="http://micahsnewyork.com">Micah's New York</a></li>
 <li><a href="http://mightymechanic.com/">Mighty Mechanic</a></li>
 <li><a href="http://monospaced-thoughts.com/">Monospaced Thoughts</a></li>
 <li><a href="http://nicholasemay.com">Nicholas E. May's blog</a></li>
