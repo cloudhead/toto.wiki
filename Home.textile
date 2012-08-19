@@ -12,7 +12,6 @@ h2. Blog posts about Toto
 "4 tips for how to customize a Toto blog site":http://patshaughnessy.net/2011/1/23/4-tips-for-how-to-customize-a-toto-blog-site and "Customizing Toto to support blog post categories":http://patshaughnessy.net/2011/2/3/customizing-toto-to-support-blog-post-categories by "Pat Shaughnessy":http://twitter.com/pat_shaughnessy
 "Cheap Toto Pagination":http://vincentwoo.com/2011/02/23/cheap-toto-pagination/ by "Vincent Woo":http://github.com/vincentwoo
 "AJAX Infinite Scrolling With Toto and jQuery":http://akam.me/2012/02/05/infinite-scrolling-with-jquery-and-toto/ by "Jack Biggs":http://akam.me/about
-"HOWTO: Toto & highlight.js in love":http://jakubracek.net/2012/03/03/toto-and-highlightjs-in-love/ by "Jakub Ráček":http://twitter.com/racekjakub
 "Getting Started With Toto":http://fadeyev.net/2010/05/10/getting-started-with-toto/ by "dmitryf":http://github.com/dmitryf
 
 h2. General Information
