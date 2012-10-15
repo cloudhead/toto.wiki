@@ -50,4 +50,5 @@ Please add your site here to complete the list - and to show off your work ;-).
 <li><a href="http://wowkhmer.com/">WowKhmer - Samnang Chhun</a></li>
 <li><a href="http://xtargets.com">XTargets</a></li>
 <li><a href="http://tuananh.us">tuananh.us - Tuan Anh Tran</a></li>
+<li><a href="http://blog.suspended-chord.info">a->ab, a blog about computer science, math, and thought</a></li>
 </ul> 
